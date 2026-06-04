@@ -49,7 +49,7 @@ function Main() {
                 </a>
               </li>
               <li>
-                <a href="Resume-26-09-23.pdf" target="_blank" rel="noreferrer">
+                <a href="Gideon-Jones-Resume-2026-05-12.pdf" target="_blank" rel="noreferrer">
                   <Icon.FileText />
                   <p className="descriptionText">Resume</p>
                 </a>
