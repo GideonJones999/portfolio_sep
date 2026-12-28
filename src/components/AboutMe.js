@@ -32,13 +32,13 @@ function AboutMe() {
           really works and what I can do to make significant changes.{" "}
         </p>
         <p>
-          Since July 2026 I've been a QA Intern at{" "}
+          From July to December 2026, I was a Software Engineering Intern at{" "}
           <a href="https://www.mindsmith.ai/" target="_blank" rel="noreferrer">
             Mindsmith
           </a>
-          , a platform for building online lessons with AI. I test new features
-          by hand, track down what's going wrong, and open pull requests for
-          some of the fixes myself.
+          , a platform for building online lessons with AI. I tested new
+          features by hand, tracked down what was going wrong, and opened pull
+          requests for some of the fixes myself.
         </p>
         <p>
           Before that, I was a GIS Intern with Provo City Public Works, where I

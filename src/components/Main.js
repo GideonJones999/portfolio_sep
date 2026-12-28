@@ -60,7 +60,8 @@ function Main() {
         <p>
           Hey, my name is Gideon! I'm a Full-Stack Software Developer, with
           experience in React, TypeScript, Python, C#, and more. I'm studying
-          Software Engineering at BYU and working as a QA Intern at Mindsmith.
+          Software Engineering at BYU, and I recently finished a Software
+          Engineering internship at Mindsmith.
           Feel free to take a look around! You can contact me at{" "}
           <a href="mailto:gideon.w.jones@gmail.com">
             {" "}
