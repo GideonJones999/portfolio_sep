@@ -48,6 +48,10 @@ function AboutMe() {
           signs to the small computers that recorded sound at rocket launches.
         </p>
         <p>
+          My wife Sailor and I also welcomed our lovely baby girl into the world
+          in the Summer of 2026. Both of these girls mean the world to me.
+        </p>
+        <p>
           Outside of work, I like building things I'll actually use. I run a
           home server for my family, and my latest project is an app that{" "}
           <Link to="/projects">scans Magic: The Gathering cards</Link> and helps
