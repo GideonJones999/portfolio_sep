@@ -20,9 +20,10 @@ export default function Projects() {
             about your collection, reviews your decks, and can edit them for
             you, with an undo for every change. The back end is Python with
             FastAPI and SQLite, and the front end is React and TypeScript. It
-            runs in Docker on my home server. The live site is invite-only,
-            so send me an e-mail if you'd like to try it. Made in December of
-            2026.
+            runs in Docker on my home server. You can look around as a guest,
+            no account needed: you get your own temporary copy of my collection
+            and decks to try things in, and nothing you change is saved. Made in
+            December of 2026.
           </p>
         }
       />
@@ -35,7 +36,8 @@ export default function Projects() {
         React, Express, and MongoDB. You make an account, and then tell the
         service what movies you've seen recently and which streaming services
         you have. The site then recommends a new movie for you to watch. It
-        first ran on AWS, and now runs in Docker on my home server."
+        first ran on AWS, and now runs in Docker on my home server. You can try
+        it as a guest without making an account, and nothing you change is saved."
       />    
       <SitePreview
         title="Pokémon Match"
