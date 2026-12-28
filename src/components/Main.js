@@ -16,7 +16,7 @@ function Main() {
                 <a
                   target="_blank"
                   rel="noreferrer"
-                  href="https://www.linkedin.com/in/gideon-jones-9173081b2/"
+                  href="https://www.linkedin.com/in/gideon-jones/"
                 >
                   <Icon.Linkedin />
                   <p className="descriptionText">LinkedIn</p>
@@ -49,7 +49,7 @@ function Main() {
                 </a>
               </li>
               <li>
-                <a href="Gideon-Jones-Resume-2026-05-12.pdf" target="_blank" rel="noreferrer">
+                <a href="Gideon-Jones-Resume.pdf" target="_blank" rel="noreferrer">
                   <Icon.FileText />
                   <p className="descriptionText">Resume</p>
                 </a>
@@ -59,13 +59,14 @@ function Main() {
         </div>
         <p>
           Hey, my name is Gideon! I'm a Full-Stack Software Developer, with
-          experience in C#, JS, React, and more. Feel free to take a look
-          around! You can contact me at{" "}
+          experience in React, TypeScript, Python, C#, and more. I'm studying
+          Software Engineering at BYU and working as a QA Intern at Mindsmith.
+          Feel free to take a look around! You can contact me at{" "}
           <a href="mailto:gideon.w.jones@gmail.com">
             {" "}
             gideon.w.jones@gmail.com
           </a>
-          . This is my newest{" "}
+          . This is my{" "}
           <a
             href="https://github.com/GideonJones999/portfolio_sep"
             target="_blank"
@@ -73,7 +74,8 @@ function Main() {
           >
             Portfolio
           </a>
-          , made in September of 2023 using React.
+          , first made in September of 2023 using React, and now hosted on my own
+          home server.
         </p>
       </div>
     </div>

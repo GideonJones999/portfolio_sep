@@ -7,10 +7,35 @@ export default function Projects() {
     <div className="Projects-Container">
       <h2>Projects</h2>
       <SitePreview
+        img="mtg-scanner.png"
+        title="Magic Card Scanner & Deck Builder"
+        site="https://mtg.jonesfamserver.us/"
+        description={
+          <p>
+            Take a photo of up to 12 Magic: The Gathering cards, and this app
+            works out exactly which cards and printings they are, then keeps
+            them in a collection you can build decks from. It finds the cards
+            with OpenCV, reads them with Tesseract OCR, and looks them up on
+            Scryfall. An AI helper built on the Claude API answers questions
+            about your collection, reviews your decks, and can edit them for
+            you, with an undo for every change. The back end is Python with
+            FastAPI and SQLite, and the front end is React and TypeScript. It
+            runs in Docker on my home server. The live site is invite-only,
+            so send me an e-mail if you'd like to try it. Made in December of
+            2026.
+          </p>
+        }
+      />
+      <SitePreview
+        img="movie-pick.png"
         title="What to Watch"
-        site="https://startup.moviepick.click/"
+        site="https://moviepick.jonesfamserver.us/"
         gitLink="https://github.com/GideonJones999/WhatToWatch/tree/react-branch"
-        description={"A Project made for my CS 260 class at BYU, using React, Mongo DB, and is hosted on AWS. You manke an account, and then tell the service what movies you've seen recently, and your streeming services. The site then recommends a new movie for you to watch. Will return to the project in the coming future."}
+        description="A project made for my CS 260 class at BYU in Winter 2025, using
+        React, Express, and MongoDB. You make an account, and then tell the
+        service what movies you've seen recently and which streaming services
+        you have. The site then recommends a new movie for you to watch. It
+        first ran on AWS, and now runs in Docker on my home server."
       />    
       <SitePreview
         title="Pokémon Match"

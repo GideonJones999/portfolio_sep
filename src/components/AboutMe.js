@@ -1,18 +1,12 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import "../styles/AboutMe.scss";
 
 function AboutMe() {
   const current = new Date();
-  const getCurrentYear = `${current.getFullYear()}`;
-  const getCurrentMonth = `${current.getMonth() + 1}`;
-  const getCurrentDay = `${current.getDate()}`;
-
-  let currentAge = 0;
-  if ((getCurrentMonth === 4 && getCurrentDay >= 19) || getCurrentMonth > 4) {
-    currentAge = getCurrentYear - 2003;
-  } else {
-    currentAge = getCurrentYear - 2004;
-  }
+  const month = current.getMonth() + 1;
+  const hadBirthday = month > 4 || (month === 4 && current.getDate() >= 19);
+  const currentAge = current.getFullYear() - (hadBirthday ? 2003 : 2004);
 
   return (
     <div id="about-container">
@@ -32,16 +26,38 @@ function AboutMe() {
             target="_blank"
             rel="noreferrer"
           >
-            Software Development
+            Software Engineering
           </a>
           . It has been an amazing opportunity to learn more about how the world
           really works and what I can do to make significant changes.{" "}
         </p>
         <p>
+          Since July 2026 I've been a QA Intern at{" "}
+          <a href="https://www.mindsmith.ai/" target="_blank" rel="noreferrer">
+            Mindsmith
+          </a>
+          , a platform for building online lessons with AI. I test new features
+          by hand, track down what's going wrong, and open pull requests for
+          some of the fixes myself.
+        </p>
+        <p>
+          Before that, I was a GIS Intern with Provo City Public Works, where I
+          built ArcGIS maps and wrote Python scripts to keep the city's data up
+          to date. I also spent two years as a Computer Specialist for BYU's
+          Physics & Astronomy Department, where I set up everything from digital
+          signs to the small computers that recorded sound at rocket launches.
+        </p>
+        <p>
+          Outside of work, I like building things I'll actually use. I run a
+          home server for my family, and my latest project is an app that{" "}
+          <Link to="/projects">scans Magic: The Gathering cards</Link> and helps
+          me build decks with them.
+        </p>
+        <p>
           In 2021 I graduated from the Web Page, Digital/Multimedia, and
           Information Resources Design Program at{" "}
           <a
-            href="https://mtec.edu/programs/web-programming-development/"
+            href="https://mtec.edu/"
             target="_blank"
             rel="noreferrer"
           >
@@ -53,10 +69,7 @@ function AboutMe() {
         </p>{" "}
         <p>
           As a part of my MTECH experience, I had an externship with{" "}
-          <a href="https://www.3octaves.com/" target="_blank" rel="noreferrer">
-            Three Octaves
-          </a>{" "}
-          where I worked on several projects, including using React in the
+          Three Octaves, where I worked on several projects, including using React in the
           Front-end, Go in the Back-end, and Testing to make sure it was all
           working correctly.{" "}
           <a
